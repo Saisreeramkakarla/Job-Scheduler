@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Production builds
+dist/
+dist-api/
+build/
+
+# Local databases & logs
+*.db
+*.db-journal
+*.log
+npm-debug.log*
+
+# Environment variables
+.env
+.env.local
+
+# Agent configuration directories
+.gemini/
+.agents/
+.system_generated/
